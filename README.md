@@ -3,3 +3,8 @@ Patched build of [suckless terminal](https://st.suckless.org/)
 
 ## Applied patches:
 * [xresources](https://st.suckless.org/patches/xresources/)
+* [kitty-graphics-protocol](https://st.suckless.org/patches/kitty-graphics-protocol/)
+
+## Additional dependencies:
+* imlib2
+* zlib
