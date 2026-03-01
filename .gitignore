@@ -1,0 +1,8 @@
+config.h
+st
+*.o
+*.orig
+*.rej
+compile_commands.json
+.cache/
+
